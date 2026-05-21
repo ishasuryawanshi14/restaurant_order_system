@@ -14,3 +14,10 @@ A PHP + MySQL based restaurant ordering system.
 - MySQL
 - XAMPP
 - HTML/CSS
+
+## Database Setup
+
+1. Create database:
+foodie_restaurant
+
+2. Import foodie_restaurant.sql
